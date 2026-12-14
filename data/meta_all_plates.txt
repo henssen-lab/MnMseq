@@ -11,7 +11,7 @@ A1	A9	MN	MPS1	y	NMS_E1	5	NMS_E1_5	./data/experiments/MPS1_Cas9_CN	./data/experim
 A1	A10	PN	MPS1	n	NMS_E1	5	NMS_E1_5	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	fail	n	n	NMS_E1_A10	n			
 A1	A11	MN	MPS1	y	NMS_E1	6	NMS_E1_6	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	y	NMS_E1_A11	n			
 A1	A12	PN	MPS1	y	NMS_E1	6	NMS_E1_6	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	y	NMS_E1_A12	n			
-A1	B1	MN	MPS1	y	NMS_E1	7	NMS_E1_7	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	y	NMS_E1_B1	y			
+A1	B1	MN	MPS1	y	NMS_E1	7	NMS_E1_7	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	n	NMS_E1_B1	y			
 A1	B2	MN	MPS1	y	NMS_E1	19	NMS_E1_19	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	n	NMS_E1_B2	n	tripplett		
 A1	B3	MN	MPS1	y	NMS_E1	8	NMS_E1_8	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	y	NMS_E1_B3	n			
 A1	B4	PN	MPS1	y	NMS_E1	8	NMS_E1_8	./data/experiments/MPS1_Cas9_CN	./data/experiments/MPS1_Cas9	2n	n	pass	y	y	NMS_E1_B4	n			
