@@ -10,3 +10,4 @@
 
 ##### This code has been tested on aarch64-apple-darwin20 (64-bit) running under: macOS Monterey 12.3.
 ##### Preprint: https://www.biorxiv.org/content/10.64898/2026.12.06.771715v1
+##### Parts of the code have been debugged, implemented or modified using Claude Opus 5.5. All generated code was manually inspected.
